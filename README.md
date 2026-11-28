@@ -55,7 +55,7 @@
   <img
     src="Assets/Projects/live-websites.svg"
     width="100%"
-    alt="Live websites: Personal Portfolio, The Koi, and Photoboothbae"
+    alt="Live websites: Personal Portfolio, The Koi, Photoboothbae, and Pikapiko-cafe"
   />
 </div>
 
