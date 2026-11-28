@@ -66,6 +66,9 @@
   <a href="https://www.photoboothbae.my.id/">
     <img src="https://img.shields.io/badge/PHOTOBOOTHBAE-Visit-C7A66A?style=for-the-badge&amp;labelColor=25231F" alt="Visit Photoboothbae" />
   </a>
+</p><a href="https://www.pikapiko-cafe.my.id">
+    <img src="https://img.shields.io/badge/PIKAPIKO-CAFE-Visit-C7A66A?style=for-the-badge&amp;labelColor=25231F" alt="Visit Pikapiko-cafe" />
+  </a>
 </p>
 
 <!-- Copy a badge link to add a website. Update live-websites.svg too to include it in the gold panel. -->
