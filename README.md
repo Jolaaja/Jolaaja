@@ -55,7 +55,7 @@
   <img
     src="Assets/Projects/live-websites.svg"
     width="100%"
-    alt="Live websites: Personal Portfolio, The Koi, Photoboothbae, and Pikapiko-cafe"
+    alt="Live websites: Personal Portfolio, The Koi, Photoboothbae, and Pikapiko Cafe"
   />
 </div>
 
@@ -66,8 +66,8 @@
   <a href="https://www.photoboothbae.my.id/">
     <img src="https://img.shields.io/badge/PHOTOBOOTHBAE-Visit-C7A66A?style=for-the-badge&amp;labelColor=25231F" alt="Visit Photoboothbae" />
   </a>
-</p><a href="https://www.pikapiko-cafe.my.id">
-    <img src="https://img.shields.io/badge/PIKAPIKO-CAFE-Visit-C7A66A?style=for-the-badge&amp;labelColor=25231F" alt="Visit Pikapiko-cafe" />
+  <a href="https://www.pikapiko-cafe.my.id/">
+    <img src="https://img.shields.io/badge/PIKAPIKO_CAFE-Visit-C7A66A?style=for-the-badge&amp;labelColor=25231F" alt="Visit Pikapiko Cafe" />
   </a>
 </p>
 

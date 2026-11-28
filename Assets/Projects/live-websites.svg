@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
     <title id="title">Live Websites</title>
-    <desc id="desc">Personal Portfolio, The Koi, and Photoboothbae live websites.</desc>
+    <desc id="desc">Personal Portfolio, The Koi, Photoboothbae, and Pikapiko Cafe live websites.</desc>
     <defs>
           <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b1a"/><stop offset="1" stop-color="#24211b"/></linearGradient>
           <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c7a66a" stop-opacity=".12"/><stop offset=".5" stop-color="#c7a66a" stop-opacity=".8"/><stop offset="1" stop-color="#c7a66a" stop-opacity=".12"/></linearGradient>
@@ -10,23 +10,29 @@
     <text x="600" y="53" text-anchor="middle" fill="#f4efe7" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="5">LIVE WEBSITES</text>
     <rect x="440" y="70" width="320" height="2" rx="1" fill="url(#rule)"/>
     <g font-family="Segoe UI,Arial,sans-serif">
-          <rect x="42" y="101" width="352" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
-          <text x="70" y="145" fill="#c7a66a" font-size="16" font-weight="700" letter-spacing="2">01 / PORTFOLIO</text>
-          <text x="70" y="190" fill="#f4efe7" font-size="24" font-weight="700">Personal Portfolio</text>
-          <text x="70" y="224" fill="#c9c1b4" font-size="18">Profile, portfolio, and project</text>
-          <text x="70" y="247" fill="#c9c1b4" font-size="18">case studies.</text>
-          <rect x="70" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
-          <rect x="424" y="101" width="352" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
-          <text x="452" y="145" fill="#c7a66a" font-size="16" font-weight="700" letter-spacing="2">02 / HOSPITALITY</text>
-          <text x="452" y="190" fill="#f4efe7" font-size="24" font-weight="700">The Koi</text>
-          <text x="452" y="224" fill="#c9c1b4" font-size="18">A hospitality website for stays,</text>
-          <text x="452" y="247" fill="#c9c1b4" font-size="18">wellness, and dining.</text>
-          <rect x="452" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
-          <rect x="806" y="101" width="352" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
-          <text x="834" y="145" fill="#c7a66a" font-size="16" font-weight="700" letter-spacing="2">03 / WEB APP</text>
-          <text x="834" y="190" fill="#f4efe7" font-size="24" font-weight="700">Photoboothbae</text>
-          <text x="834" y="224" fill="#c9c1b4" font-size="18">A free online photo booth</text>
-          <text x="834" y="247" fill="#c9c1b4" font-size="18">with printable photo strips.</text>
-          <rect x="834" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
+          <rect x="34" y="101" width="270" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
+          <text x="54" y="145" fill="#c7a66a" font-size="14" font-weight="700" letter-spacing="1">01 / PORTFOLIO</text>
+          <text x="54" y="190" fill="#f4efe7" font-size="21" font-weight="700">Personal Portfolio</text>
+          <text x="54" y="224" fill="#c9c1b4" font-size="16">Profile, portfolio, and</text>
+          <text x="54" y="247" fill="#c9c1b4" font-size="16">project case studies.</text>
+          <rect x="54" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
+          <rect x="328" y="101" width="270" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
+          <text x="348" y="145" fill="#c7a66a" font-size="14" font-weight="700" letter-spacing="1">02 / HOSPITALITY</text>
+          <text x="348" y="190" fill="#f4efe7" font-size="21" font-weight="700">The Koi</text>
+          <text x="348" y="224" fill="#c9c1b4" font-size="16">Stays, wellness, and</text>
+          <text x="348" y="247" fill="#c9c1b4" font-size="16">dining experiences.</text>
+          <rect x="348" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
+          <rect x="622" y="101" width="270" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
+          <text x="642" y="145" fill="#c7a66a" font-size="14" font-weight="700" letter-spacing="1">03 / WEB APP</text>
+          <text x="642" y="190" fill="#f4efe7" font-size="21" font-weight="700">Photoboothbae</text>
+          <text x="642" y="224" fill="#c9c1b4" font-size="16">A free online photo booth</text>
+          <text x="642" y="247" fill="#c9c1b4" font-size="16">with printable strips.</text>
+          <rect x="642" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
+          <rect x="916" y="101" width="250" height="230" rx="14" fill="#171717" stroke="#c7a66a" stroke-opacity=".28"/>
+          <text x="936" y="145" fill="#c7a66a" font-size="14" font-weight="700" letter-spacing="1">04 / CAFE</text>
+          <text x="936" y="190" fill="#f4efe7" font-size="20" font-weight="700">Pikapiko Cafe</text>
+          <text x="936" y="224" fill="#c9c1b4" font-size="16">Cafe website for</text>
+          <text x="936" y="247" fill="#c9c1b4" font-size="16">Pikapiko Cafe.</text>
+          <rect x="936" y="282" width="70" height="2" rx="1" fill="#c7a66a"/>
     </g>
 </svg>
